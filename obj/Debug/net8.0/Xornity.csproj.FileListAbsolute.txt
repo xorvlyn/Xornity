@@ -1,0 +1,11 @@
+C:\Users\Owner\source\repos\Xornity\Xornity\obj\Debug\net8.0\Xornity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\source\repos\Xornity\Xornity\obj\Debug\net8.0\Xornity.AssemblyInfoInputs.cache
+C:\Users\Owner\source\repos\Xornity\Xornity\obj\Debug\net8.0\Xornity.AssemblyInfo.cs
+C:\Users\Owner\source\repos\Xornity\Xornity\obj\Debug\net8.0\Xornity.csproj.CoreCompileInputs.cache
+C:\Users\Owner\source\repos\Xornity\Xornity\bin\Debug\net8.0\Xornity.deps.json
+C:\Users\Owner\source\repos\Xornity\Xornity\bin\Debug\net8.0\Xornity.dll
+C:\Users\Owner\source\repos\Xornity\Xornity\bin\Debug\net8.0\Xornity.pdb
+C:\Users\Owner\source\repos\Xornity\Xornity\obj\Debug\net8.0\Xornity.dll
+C:\Users\Owner\source\repos\Xornity\Xornity\obj\Debug\net8.0\refint\Xornity.dll
+C:\Users\Owner\source\repos\Xornity\Xornity\obj\Debug\net8.0\Xornity.pdb
+C:\Users\Owner\source\repos\Xornity\Xornity\obj\Debug\net8.0\ref\Xornity.dll
